@@ -18,6 +18,8 @@ from app.services.audio import AudioPreparationError, ensure_supported
 from app.services.exports import export_result
 from app.services.pipeline import load_meeting, process_meeting
 
+import utils.transport
+import utils.session
 settings = get_settings()
 settings.ensure_directories()
 static_dir = Path(__file__).parent / "static"
